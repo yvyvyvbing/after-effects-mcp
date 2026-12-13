@@ -1,0 +1,10 @@
+{
+  "mcpServers": {
+    "after-effects": {
+      "command": "C:\\Program Files\\nodejs\\node.exe",
+      "args": [
+        "C:\\path\\to\\after-effects-mcp\\server.mjs"
+      ]
+    }
+  }
+}

@@ -1,0 +1,11 @@
+node_modules/
+logs/
+previews/
+config.json
+test/.ipc-e2e/
+*.aep
+*.aepx
+*.log
+.DS_Store
+Thumbs.db
+*.tmp

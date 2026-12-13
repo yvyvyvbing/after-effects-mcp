@@ -1,0 +1,36 @@
+{
+  "name": "ae-mcp",
+  "version": "1.1.0",
+  "description": "Adobe After Effects MCP server: 50 tools plus a full ExtendScript API bridge, zero dependencies",
+  "type": "module",
+  "main": "server.mjs",
+  "bin": {
+    "ae-mcp": "server.mjs"
+  },
+  "scripts": {
+    "start": "node server.mjs",
+    "test": "node test/e2e.mjs"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "keywords": [
+    "mcp",
+    "model-context-protocol",
+    "after-effects",
+    "adobe",
+    "extendscript",
+    "ai-agent",
+    "automation"
+  ],
+  "author": "yvyvyvbing",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/yvyvyvbing/after-effects-mcp.git"
+  },
+  "bugs": {
+    "url": "https://github.com/yvyvyvbing/after-effects-mcp/issues"
+  },
+  "homepage": "https://github.com/yvyvyvbing/after-effects-mcp#readme",
+  "license": "MIT"
+}
