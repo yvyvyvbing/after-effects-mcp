@@ -6,7 +6,7 @@
 
 - AE 脚本对象整理为 **21 个对象族**。
 - 其中 **45 个** 常用操作封装为专用工具，另有 **5 个** 通用 API 桥。
-- 其余任意成员通过 **5 个通用反射工具**（`ae_api_call` / `ae_api_get` / `ae_api_set` / `ae_api_inspect` / `ae_run_script`）调用。
+- 其余任意成员通过 **5 个通用 API 工具**（`ae_api_catalog` / `ae_api_call` / `ae_api_get` / `ae_api_set` / `ae_api_inspect`）查询与调用；`ae_run_script` 作为复杂场景的逃生舱。
 - 结论：**所有 Adobe 暴露给 ExtendScript 的脚本成员都可调用**；不是“只覆盖了 50 个方法”。
 
 ## 三级可达模型
@@ -14,7 +14,7 @@
 | 层级 | 工具 | 适合场景 |
 | --- | --- | --- |
 | 1. 专用工具 | 45 个语义化工具 | 建合成、加图层、效果、遮罩、摄像机、渲染等高频操作 |
-| 2. 通用反射桥 | 5 个工具（`ae_api_call` / `ae_api_get` / `ae_api_set` / `ae_api_inspect` / `ae_api_catalog`） | 任意对象、任意方法/属性；新版本新增 API 也无需改插件 |
+| 2. 通用 API 工具 | 5 个工具（`ae_api_call` / `ae_api_get` / `ae_api_set` / `ae_api_inspect` / `ae_api_catalog`） | 任意对象、任意方法/属性；新版本新增 API 也无需改插件 |
 | 3. 逃生舱 | `ae_run_script` | 需要构造复杂宿主对象、循环、条件判断或特殊表达式时 |
 
 通用桥用 ExtendScript 表达式定位对象，例如：
